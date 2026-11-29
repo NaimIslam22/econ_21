@@ -1,3 +1,4 @@
+```javascript
 /**
  * Central Chapter Registry
  * ------------------------
@@ -77,6 +78,25 @@ window.STUDY_NOTES_CONFIG = {
         "Microeconomic Duality & Institutions",
         "Agrarian-Industrial Matrix"
       ]
+    },
+    {
+      id: "chapter-05",
+      number: "05",
+      slug: "chapter-04-gdp-growth",
+      path: "chapters/chapter-04-gdp-growth/index.html",
+      title: "Measuring GDP and Economic Growth",
+      shortTitle: "Measuring GDP & Growth",
+      subtitle: "Expenditure & Income Approaches, Nominal vs. Real GDP, Business Cycles, PPP & Living Standards",
+      lectureSource: "Michael Parkin · Chapter 4",
+      topics: [
+        "GDP Definition & Circular Flow",
+        "Expenditure vs. Income Approach",
+        "Nominal, Real & Potential GDP",
+        "Business Cycles & PPP",
+        "Limitations of Real GDP"
+      ]
     }
   ]
 };
+
+```
